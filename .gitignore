@@ -1,0 +1,8 @@
+cam_config.json
+cam_config.json.tmp
+motion_clips/
+__pycache__/
+*.pyc
+*.mp4
+*.jpg
+*.h264
